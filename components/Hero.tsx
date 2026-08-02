@@ -1,16 +1,15 @@
+"use client";
+
+import RotatingHeadline from "./RotatingHeadline";
+
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden">
-      {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-white via-[#f8fafc] to-[#eef7f3]" />
+    <section className="relative overflow-hidden bg-gradient-to-br from-white via-[#f8fafc] to-[#eef7f3]">
 
-      {/* Top Left Blur */}
-      <div className="absolute -top-32 -left-32 w-[420px] h-[420px] rounded-full bg-[#006B4F]/10 blur-3xl"></div>
+      {/* Background Effects */}
+      <div className="absolute -top-40 -left-40 h-[500px] w-[500px] rounded-full bg-[#006B4F]/10 blur-3xl" />
+      <div className="absolute -bottom-40 -right-40 h-[500px] w-[500px] rounded-full bg-[#B7410E]/10 blur-3xl" />
 
-      {/* Bottom Right Blur */}
-      <div className="absolute -bottom-32 -right-32 w-[420px] h-[420px] rounded-full bg-[#B7410E]/10 blur-3xl"></div>
-
-      {/* Grid Pattern */}
       <div
         className="absolute inset-0 opacity-[0.04]"
         style={{
@@ -20,113 +19,198 @@ export default function Hero() {
         }}
       />
 
-      <div className="relative max-w-7xl mx-auto px-6 pt-36 pb-32">
+      <div className="relative max-w-7xl mx-auto px-6 py-24">
 
-        {/* Company Name */}
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+
+  {/* LEFT SIDE */}
+  <div className="pt-12 lg:pt-16">
+
+    {/* Company Name */}
         <div className="text-center">
 
-          <h2 className="text-5xl md:text-6xl font-black tracking-wide text-[#006B4F]">
+          <h2 className="text-5xl md:text-6xl font-black text-[#006B4F]">
             PROGATI GROUP
           </h2>
 
-          <div className="mt-3 inline-block px-6 py-2 rounded-full bg-[#B7410E]/10 border border-[#B7410E]/20">
-            <span className="text-[#B7410E] font-semibold tracking-[3px] uppercase text-sm">
+          <div className="mt-4 inline-flex rounded-full border border-[#B7410E]/20 bg-[#B7410E]/10 px-6 py-2">
+
+            <span className="text-sm font-semibold uppercase tracking-[4px] text-[#B7410E]">
               Together Towards Progress
             </span>
+
           </div>
 
+        </div>
+
+        {/* Rotating Text */}
+
+        <div className="mt-16">
+          <RotatingHeadline />
         </div>
 
         {/* Main Heading */}
 
-        <div className="mt-20 text-center">
+        <div className="mt-8 text-center">
 
-          <h1 className="text-6xl md:text-7xl font-extrabold leading-tight">
-
-            <span className="text-[#0F172A]">
-              Discover Your
-            </span>
-
-            <br />
-
-            <span className="text-[#B7410E]">
-              True Potential
-            </span>
-
-            <br />
-
-            <span className="text-[#006B4F]">
-              Build Your Future
-            </span>
-
-            <br />
-
-            <span className="text-[#0F172A]">
-              With Confidence.
-            </span>
-
+          <h1 className="text-5xl font-black leading-tight text-slate-900 md:text-7xl">
+            Scientific Career Guidance
           </h1>
 
-          <div className="mt-10 h-1 w-40 mx-auto rounded-full bg-gradient-to-r from-[#006B4F] to-[#B7410E]"></div>
+          <h2 className="mt-4 text-3xl font-bold text-[#006B4F] md:text-4xl">
+            Through Psychometric Assessment
+          </h2>
 
-          <p className="mt-10 max-w-4xl mx-auto text-xl leading-9 text-slate-600">
-
-            Scientific Career Guidance through
-            <span className="font-semibold text-[#006B4F]">
-              {" "}Psychometric Assessment
-            </span>
-            {" "}and
-            <span className="font-semibold text-[#B7410E]">
-              {" "}DMIT
-            </span>
-            , helping students, graduates and professionals make informed academic and career decisions.
-
+          <p className="mx-auto mt-8 max-w-3xl text-xl leading-9 text-slate-600">
+            Discover your strengths, identify your abilities and confidently
+            choose the right educational and career path through scientifically
+            validated psychometric assessments and expert counselling.
           </p>
 
+          {/* CTA Buttons */}
+
+          <div className="mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row">
+
+            <button className="rounded-2xl bg-[#006B4F] px-8 py-4 text-lg font-semibold text-white shadow-xl transition hover:scale-105 hover:bg-[#005540]">
+              Book Assessment
+            </button>
+
+            <button className="rounded-3xl border-2 border-[#006B4F] px-8 py-4 text-lg font-semibold text-[#006B4F] transition hover:bg-[#006B4F] hover:text-white">
+              Explore Services
+            </button>
+
+          </div>
+
         </div>
+                {/* Trust Statistics */}
 
-        {/* Bottom Feature Bar */}
+        <div className="mt-50 grid gap-30 md:grid-cols-3 max-w-3xl ml-auto">
 
-        <div className="mt-20 grid md:grid-cols-3 gap-6">
+          <div className="rounded-3xl border border-slate-200 bg-white/100 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-          <div className="bg-white rounded-3xl shadow-xl border border-slate-200 p-8 text-center">
+            <div className="text-5xl mb-4">🎯</div>
 
-            <h3 className="text-[#006B4F] text-3xl font-bold">
-              Scientific
+            <h3 className="text-4xl font-black text-[#006B4F]">
+              100%
             </h3>
 
-            <p className="mt-3 text-slate-600">
-              Evidence-based career assessment.
+            <p className="mt-3 text-slate-600 font-medium">
+              Scientific Assessment
             </p>
 
           </div>
 
-          <div className="bg-white rounded-3xl shadow-xl border border-slate-200 p-8 text-center">
+          <div className="rounded-3xl border border-slate-200 bg-white/80 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-            <h3 className="text-[#B7410E] text-3xl font-bold">
-              Trusted
+            <div className="text-5xl mb-4">👨‍🎓</div>
+
+            <h3 className="text-1xl font-black text-[#B7410E]">
+              Students
             </h3>
 
-            <p className="mt-3 text-slate-600">
-              Helping students and parents make confident decisions.
+            <p className="mt-3 text-slate-600 font-medium">
+              School • College • Graduate
             </p>
 
           </div>
 
-          <div className="bg-white rounded-3xl shadow-xl border border-slate-200 p-8 text-center">
+          <div className="rounded-3xl border border-slate-200 bg-white/80 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-            <h3 className="text-[#006B4F] text-3xl font-bold">
+            <div className="text-5xl mb-4">🚀</div>
+
+            <h3 className="text-1xl font-black text-[#006B4F]">
               Future Ready
             </h3>
 
-            <p className="mt-3 text-slate-600">
-              Personalized guidance for academic and career success.
+            <p className="mt-3 text-slate-600 font-medium">
+              Career Planning & Expert Guidance
             </p>
 
           </div>
 
         </div>
 
+        {/* Trust Badges */}
+
+        <div className="mt-20 flex flex-wrap justify-center gap-5">
+
+          <div className="rounded-full border border-[#006B4F]/20 bg-[#006B4F]/10 px-6 py-3">
+            <span className="font-semibold text-[#006B4F]">
+              ✔ Scientific Assessment
+            </span>
+          </div>
+
+          <div className="rounded-full border border-[#B7410E]/20 bg-[#B7410E]/10 px-6 py-3">
+            <span className="font-semibold text-[#B7410E]">
+              ✔ Expert Counselling
+            </span>
+          </div>
+
+          <div className="rounded-full border border-slate-200 bg-white px-6 py-3 shadow-md">
+            <span className="font-semibold text-slate-700">
+              ✔ Personalized Career Roadmap
+            </span>
+          </div>
+
+        </div>
+  </div>
+
+
+  {/* RIGHT SIDE */}
+
+<div className="relative flex justify-center">
+
+  {/* Main Illustration */}
+
+  <img
+    src="/images/brain-finger.png"
+    alt="Brain Illustration"
+    className="w-full max-w-xl"
+  />
+
+  {/* Floating Abacus Card */}
+<div className="absolute -top-95 right-6 w-80 rounded-3xl bg-white p-6 shadow-2xl border border-orange-200 z-20">
+    <div className="flex items-center gap-4">
+
+      <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-orange-100 text-4xl">
+        🧮
+      </div>
+
+      <div>
+
+        <h3 className="text-xl font-bold text-[#B7410E]">
+          ABACUS
+        </h3>
+
+        <p className="font-semibold text-[#006B4F]">
+          Facilities Available Here
+        </p>
+
+      </div>
+
+    </div>
+
+    <div className="mt-5 space-y-2 text-sm text-slate-600">
+
+      <p>✔ Faster Calculation</p>
+
+      <p>✔ Improve Memory</p>
+
+      <p>✔ Better Concentration</p>
+
+      <p>✔ Brain Development</p>
+
+    </div>
+
+    <button className="mt-6 w-full rounded-xl bg-[#B7410E] py-3 font-semibold text-white hover:bg-[#9d360b]">
+      Enquire Now
+    </button>
+
+  </div>
+
+</div>
+
+</div>
       </div>
     </section>
   );

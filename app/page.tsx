@@ -9,18 +9,23 @@ import Contact from "@/components/Contact";
 import AboutCompany from "@/components/AboutCompany";
 import Testimonials from "@/components/Testimonials"
 import AssessmentOptions from "@/components/AssessmentOptions";
-
+import BrainConnection from "@/components/BrainConnection";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import FAQ from "@/components/FAQ";
 import Booking from "@/components/Booking";
 import Process from "@/components/Process";
 import WhyAssessment from "@/components/WhyAssessment";
 import Footer from "@/components/Footer";
+import Stats from "@/components/Stats";
+import WhyChoose from "@/components/WhyChoose";
 export default function Home() {
   return (
     <>
       <Navbar />
       <Hero />
+      <WhyChoose />
+      <BrainConnection />
+      <Stats />
       <AboutCompany />
       <Features />
       <Services />

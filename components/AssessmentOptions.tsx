@@ -1,45 +1,49 @@
 export default function AssessmentOptions() {
   return (
-    <section className="py-24">
+    <section id="assessment" className="py-24">
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* Heading */}
         <div className="text-center mb-16">
           <p className="uppercase tracking-[4px] text-[#B7410E] font-semibold">
-            Choose Your Assessment
+            Assessment Programs
           </p>
 
           <h2 className="mt-4 text-5xl font-bold text-[#006B4F]">
-            Find the Right Assessment for You
+            Choose Your Assessment
           </h2>
 
-          <p className="mt-6 text-lg text-slate-600 max-w-3xl mx-auto">
-            We offer two scientifically designed assessment services. Select the
-            one that best matches your age and career planning needs.
+          <p className="mt-6 text-lg text-slate-600 max-w-3xl mx-auto leading-8">
+            We offer two scientifically designed assessment programs to help
+            students, parents and professionals discover their strengths,
+            abilities and make informed educational and career decisions.
           </p>
         </div>
 
+        {/* Cards */}
         <div className="grid lg:grid-cols-2 gap-10">
 
           {/* Psychometric */}
-          <div className="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all">
+          <div className="group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-lg hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-            <div className="bg-[#006B4F] text-white p-8">
-              <h3 className="text-3xl font-bold">
+            <div className="bg-[#006B4F] p-8">
+              <h3 className="text-4xl font-bold text-white">
                 Psychometric Assessment
               </h3>
 
-              <p className="mt-3 text-green-100">
-                Scientific career assessment for academic and professional growth.
+              <p className="mt-3 text-green-100 text-lg">
+                Scientific career assessment for academic and professional
+                growth.
               </p>
             </div>
 
             <div className="p-8">
 
-              <h4 className="font-bold text-[#006B4F] text-xl">
+              <h4 className="text-2xl font-bold text-[#006B4F] mb-5">
                 Suitable For
               </h4>
 
-              <ul className="mt-4 space-y-3 text-slate-600">
+              <ul className="space-y-3 text-slate-700">
                 <li>✔ Class VIII to XII Students</li>
                 <li>✔ College Students</li>
                 <li>✔ Graduates</li>
@@ -48,44 +52,44 @@ export default function AssessmentOptions() {
 
               <hr className="my-8" />
 
-              <h4 className="font-bold text-[#006B4F] text-xl">
+              <h4 className="text-2xl font-bold text-[#006B4F] mb-5">
                 Includes
               </h4>
 
-              <ul className="mt-4 space-y-3 text-slate-600">
+              <ul className="space-y-3 text-slate-700">
                 <li>✔ Personality Assessment</li>
                 <li>✔ Aptitude Analysis</li>
-                <li>✔ Interest Mapping</li>
-                <li>✔ Career Recommendations</li>
+                <li>✔ Interest Profiling</li>
+                <li>✔ Learning Style Analysis</li>
+                <li>✔ Career Recommendation</li>
+                <li>✔ Detailed Report</li>
+                <li>✔ One-to-One Career Counselling</li>
               </ul>
-
-              <button className="mt-10 w-full bg-[#006B4F] hover:bg-[#00563F] text-white py-4 rounded-xl font-semibold transition">
-                Book Psychometric Test
-              </button>
 
             </div>
           </div>
 
           {/* DMIT */}
-          <div className="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden hover:shadow-2xl transition-all">
+          <div className="group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-lg hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
-            <div className="bg-[#B7410E] text-white p-8">
-              <h3 className="text-3xl font-bold">
+            <div className="bg-[#B7410E] p-8">
+              <h3 className="text-4xl font-bold text-white">
                 DMIT Assessment
               </h3>
 
-              <p className="mt-3 text-orange-100">
-                Fingerprint-based assessment for identifying inborn potential.
+              <p className="mt-3 text-orange-100 text-lg">
+                Fingerprint-based assessment to identify inborn potential and
+                natural abilities.
               </p>
             </div>
 
             <div className="p-8">
 
-              <h4 className="font-bold text-[#B7410E] text-xl">
+              <h4 className="text-2xl font-bold text-[#006B4F] mb-5">
                 Suitable For
               </h4>
 
-              <ul className="mt-4 space-y-3 text-slate-600">
+              <ul className="space-y-3 text-slate-700">
                 <li>✔ Children</li>
                 <li>✔ Students of All Classes</li>
                 <li>✔ Teenagers</li>
@@ -94,26 +98,24 @@ export default function AssessmentOptions() {
 
               <hr className="my-8" />
 
-              <h4 className="font-bold text-[#B7410E] text-xl">
+              <h4 className="text-2xl font-bold text-[#006B4F] mb-5">
                 Includes
               </h4>
 
-              <ul className="mt-4 space-y-3 text-slate-600">
+              <ul className="space-y-3 text-slate-700">
                 <li>✔ Brain Dominance Report</li>
+                <li>✔ Multiple Intelligence Analysis</li>
                 <li>✔ Learning Style Analysis</li>
+                <li>✔ Personality Insights</li>
                 <li>✔ Talent Identification</li>
-                <li>✔ Personalized Guidance</li>
+                <li>✔ Career Guidance</li>
+                <li>✔ Expert Consultation</li>
               </ul>
-
-              <button className="mt-10 w-full bg-[#B7410E] hover:bg-[#96340C] text-white py-4 rounded-xl font-semibold transition">
-                Book DMIT Test
-              </button>
 
             </div>
           </div>
 
         </div>
-
       </div>
     </section>
   );
