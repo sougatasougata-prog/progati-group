@@ -4,8 +4,18 @@ import RotatingHeadline from "./RotatingHeadline";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-white via-[#f8fafc] to-[#eef7f3]">
+    <section className="relative overflow-hidden">
+{/* Background Image */}
+<div
+  className="absolute inset-0 bg-cover bg-center scale-105"
+  style={{
+    backgroundImage: "url('/images/hero-bg.jpg')",
+  }}
+/>
 
+<div className="absolute inset-0 bg-black/10" />
+
+<div className="absolute inset-0 bg-gradient-to-r from-[#006B4F]/10 via-transparent to-transparent" />
       {/* Background Effects */}
       <div className="absolute -top-40 -left-40 h-[500px] w-[500px] rounded-full bg-[#006B4F]/10 blur-3xl" />
       <div className="absolute -bottom-40 -right-40 h-[500px] w-[500px] rounded-full bg-[#B7410E]/10 blur-3xl" />
@@ -53,7 +63,7 @@ export default function Hero() {
 
         <div className="mt-8 text-center">
 
-          <h1 className="text-5xl font-black leading-tight text-slate-900 md:text-7xl">
+          <h1 className="text-5xl font-black leading-tight text-[#B7410E] md:text-7xl">
             Scientific Career Guidance
           </h1>
 
@@ -61,7 +71,7 @@ export default function Hero() {
             Through Psychometric Assessment
           </h2>
 
-          <p className="mx-auto mt-8 max-w-3xl text-xl leading-9 text-slate-600">
+          <p className="mx-auto mt-8 max-w-3xl text-xl leading-9 text-[#B7410E]">
             Discover your strengths, identify your abilities and confidently
             choose the right educational and career path through scientifically
             validated psychometric assessments and expert counselling.
@@ -94,7 +104,7 @@ export default function Hero() {
               99%
             </h3>
 
-            <p className="mt-2 text-slate-550 font-medium">
+            <p className="mt-3 text-slate-200 font-medium">
               Scientific Assessment
             </p>
 
@@ -114,7 +124,7 @@ export default function Hero() {
 
           </div>
 
-          <div className="rounded-3xl border border-slate-200 bg-white/80 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+          <div className="rounded-3xl border border-slate-200 bg-white/100 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
             <div className="text-5xl mb-4">🚀</div>
 
@@ -135,9 +145,9 @@ export default function Hero() {
         <div className="mt-20 flex flex-wrap justify-center gap-5">
 
           <div className="rounded-full border border-[#006B4F]/20 bg-[#006B4F]/10 px-6 py-3">
-            <span className="font-semibold text-[#006B4F]">
-              ✔ Scientific Assessment
-            </span>
+            <span className="font-semibold text-[#B7410E]">
+  ✔ Scientific Assessment
+</span>
           </div>
 
           <div className="rounded-full border border-[#B7410E]/20 bg-[#B7410E]/10 px-6 py-3">
