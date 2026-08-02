@@ -86,15 +86,15 @@ export default function Hero() {
 
         <div className="mt-50 grid gap-30 md:grid-cols-3 max-w-3xl ml-auto">
 
-          <div className="rounded-3xl border border-slate-200 bg-white/100 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
+          <div className="rounded-3xl border border-slate-200 bg-white/150 backdrop-blur-md p-8 text-center shadow-xl hover:-translate-y-2 hover:shadow-2xl transition-all duration-300">
 
             <div className="text-5xl mb-4">🎯</div>
 
-            <h3 className="text-4xl font-black text-[#006B4F]">
-              100%
+            <h3 className="text-2xl font-black text-[#006B4F]">
+              99%
             </h3>
 
-            <p className="mt-3 text-slate-600 font-medium">
+            <p className="mt-2 text-slate-550 font-medium">
               Scientific Assessment
             </p>
 

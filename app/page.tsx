@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import CareerCounselling from "@/components/CareerCounselling";
 import Features from "@/components/Features";
 import Services from "@/components/Services";
 import Psychometric from "@/components/Psychometric";
@@ -23,6 +24,7 @@ export default function Home() {
     <>
       <Navbar />
       <Hero />
+      <CareerCounselling />
       <WhyChoose />
       <BrainConnection />
       <Stats />
