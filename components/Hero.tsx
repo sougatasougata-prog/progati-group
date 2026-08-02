@@ -71,10 +71,9 @@ export default function Hero() {
 
         <div className="mt-8 text-center">
 
-          <h1 className="text-5xl font-black leading-tight text-[#B7410E] md:text-7xl">
-            Scientific Career Guidance
-          </h1>
-
+        <h1 className="text-5xl md:text-7xl font-black leading-tight text-orange-400">
+  Scientific <span className="text-[#006B4F]">Career</span> Guidance
+</h1>
           <h2 className="mt-4 text-3xl font-bold text-white md:text-4xl">
   Through DMIT And Psychometric Assessment
 </h2>
