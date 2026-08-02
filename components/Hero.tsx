@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import RotatingHeadline from "./RotatingHeadline";
 
 export default function Hero() {
@@ -38,16 +39,23 @@ export default function Hero() {
 
     {/* Company Name */}
         <div className="text-center">
-
-          <h2 className="text-5xl md:text-6xl font-black text-[#006B4F]">
-            PROGATI GROUP
-          </h2>
+<motion.h2
+  animate={{ y: [0, -10, 0] }}
+  transition={{
+    duration: 2,
+    repeat: Infinity,
+    ease: "easeInOut",
+  }}
+  className="text-5xl md:text-6xl font-black text-[#FFD700] drop-shadow-lg"
+>
+  PROGATI GROUP
+</motion.h2>
 
           <div className="mt-4 inline-flex rounded-full border border-[#B7410E]/20 bg-[#B7410E]/10 px-6 py-2">
 
-            <span className="text-sm font-semibold uppercase tracking-[4px] text-[#B7410E]">
-              Together Towards Progress
-            </span>
+           <span className="text-sm font-bold uppercase tracking-[4px] text-[#B7410E]">
+  Together Towards Progress
+</span>
 
           </div>
 
@@ -67,14 +75,13 @@ export default function Hero() {
             Scientific Career Guidance
           </h1>
 
-          <h2 className="mt-4 text-3xl font-bold text-[#006B4F] md:text-4xl">
-            Through Psychometric Assessment
-          </h2>
-
-          <p className="mx-auto mt-8 max-w-3xl text-xl leading-9 text-[#B7410E]">
+          <h2 className="mt-4 text-3xl font-bold text-white md:text-4xl">
+  Through DMIT And Psychometric Assessment
+</h2>
+          <p className="mx-auto mt-8 max-w-3xl text-xl leading-9 text-yellow-300 font-bold tracking-wide">
             Discover your strengths, identify your abilities and confidently
             choose the right educational and career path through scientifically
-            validated psychometric assessments and expert counselling.
+            validated DMIT And Psychometric assessments and expert counselling.
           </p>
 
           {/* CTA Buttons */}
