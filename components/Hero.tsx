@@ -71,9 +71,13 @@ export default function Hero() {
 
         <div className="mt-8 text-center">
 
-        <h1 className="text-5xl md:text-7xl font-black leading-tight text-orange-400">
-  Scientific <span className="text-[#006B4F]">Career</span> Guidance
+       <h1 className="text-5xl md:text-7xl font-black leading-tight">
+  <span className="text-orange-400">Scientific</span>{" "}
+  <span className="text-white drop-shadow-lg">Career</span>{" "}
+  <span className="text-[#006B4F]">Guidance</span>
 </h1>
+git commit -m "Update homepage design"
+git push origin main
           <h2 className="mt-4 text-3xl font-bold text-white md:text-4xl">
   Through DMIT And Psychometric Assessment
 </h2>
@@ -83,19 +87,7 @@ export default function Hero() {
             validated DMIT And Psychometric assessments and expert counselling.
           </p>
 
-          {/* CTA Buttons */}
-
-          <div className="mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row">
-
-            <button className="rounded-2xl bg-[#006B4F] px-8 py-4 text-lg font-semibold text-white shadow-xl transition hover:scale-105 hover:bg-[#005540]">
-              Book Assessment
-            </button>
-
-            <button className="rounded-3xl border-2 border-[#006B4F] px-8 py-4 text-lg font-semibold text-[#006B4F] transition hover:bg-[#006B4F] hover:text-white">
-              Explore Services
-            </button>
-
-          </div>
+         {/* CTA Buttons removed */}
 
         </div>
                 {/* Trust Statistics */}
